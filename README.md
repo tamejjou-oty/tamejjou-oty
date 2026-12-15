@@ -176,7 +176,7 @@ Most of my code lives in private repositories, which public statistics cards don
 ## Contact
 
 <p>
-  <a href="https://twitter.com/Othmanetamejjou">X / Twitter — @Othmanetamejjou</a> ·
+  <a href="https://www.instagram.com/othmane_tamejjou/">Instagram — @othmane_tamejjou</a> ·
   <a href="https://github.com/tamejjou-oty">GitHub — tamejjou-oty</a>
 </p>
 
