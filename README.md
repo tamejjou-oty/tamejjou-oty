@@ -50,7 +50,7 @@ A Windows app that turns long videos, ideas and voice recordings into captioned 
 - Sold with a 7-day free trial, licence activation and in-app updates
 
 **Built with:** Python · TypeScript · React · Tauri · Laravel (website)<br>
-**Status:** 🟢 Released · [Website](https://ai-clip-studio.pixatech.ma) · [Download page](https://github.com/tamejjou-oty/AI-Clip-Studio)
+**Status:** 🟢 Released · [Website and download](https://ai-clip-studio.pixatech.ma) · source private
 
 </td>
 </tr>
