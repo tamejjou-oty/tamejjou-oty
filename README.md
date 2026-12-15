@@ -94,6 +94,8 @@ A Node.js script that compares products, prices and stock between two online sto
 
 **[1337](https://github.com/tamejjou-oty/1337)** — C exercises (C00–C02) and shell exercises from the 1337 coding school piscine, 2024. 🟤 Archived
 
+**CS50 coursework** — C programs from Harvard's CS50 course (weeks 1–3: conditions, loops, arrays, command-line arguments, search), written in the CS50 codespace, 2024. 🟤 Archived · private workspace
+
 </details>
 
 <br>
