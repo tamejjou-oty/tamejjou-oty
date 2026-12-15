@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Othmane Tamejjou</title>
+  <desc id="d">Web developer and builder of desktop tools for SEO, e-commerce and automation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070d1f"/>
+      <stop offset="0.6" stop-color="#0b1633"/>
+      <stop offset="1" stop-color="#0f2350"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e3a8a" stroke-opacity="0.25" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+  <g font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="64" y="118" fill="#f8fafc" font-size="52" font-weight="700" letter-spacing="0.5">Othmane Tamejjou</text>
+    <rect x="66" y="140" width="96" height="4" rx="2" fill="url(#line)"/>
+    <text x="64" y="190" fill="#93c5fd" font-size="24" font-weight="500">Web Developer · Desktop Tools · E-commerce</text>
+    <text x="64" y="232" fill="#94a3b8" font-size="18">Websites, SEO software and automation for real businesses in Marrakech, Morocco</text>
+  </g>
+  <g transform="translate(930 78)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="200" height="140" rx="12" stroke="#3b82f6" stroke-opacity="0.7" stroke-width="2" fill="#0b1633" fill-opacity="0.6"/>
+    <path d="M0 30H200" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="18" cy="15" r="4" fill="#3b82f6" stroke="none"/>
+    <circle cx="34" cy="15" r="4" fill="#60a5fa" stroke="none" fill-opacity="0.7"/>
+    <circle cx="50" cy="15" r="4" fill="#93c5fd" stroke="none" fill-opacity="0.5"/>
+    <path d="M28 62l-14 16 14 16" stroke="#22d3ee" stroke-width="4"/>
+    <path d="M172 62l14 16-14 16" stroke="#22d3ee" stroke-width="4"/>
+    <path d="M60 70H140M60 88H124M60 106H112" stroke="#93c5fd" stroke-opacity="0.8" stroke-width="5"/>
+  </g>
+</svg>
