@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#website-portfolio">Websites</a> ·
-  <a href="#skills--technologies">Skills</a> ·
-  <a href="#what-im-working-on">Now</a> ·
-  <a href="#contact">Contact</a>
+  <a href="#user-content-featured-projects">Projects</a> ·
+  <a href="#user-content-website-portfolio">Websites</a> ·
+  <a href="#user-content-skills--technologies">Skills</a> ·
+  <a href="#user-content-what-im-working-on">Now</a> ·
+  <a href="#user-content-contact">Contact</a>
 </p>
 
 ---
