@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Othmane Tamejjou — Web Developer · Desktop Tools · E-commerce" width="100%">
+  <img src="assets/header.svg" alt="Othmane Tamejjou — Software Engineering Student · Websites · Desktop Tools" width="100%">
 </p>
 
 <p align="center">
@@ -28,16 +28,16 @@ I'm Othmane, a software engineering student from Morocco who builds things that 
 <tr>
 <td width="50%" valign="top">
 
-### SEO Top Audit
+### [SEO Top Audit](https://github.com/tamejjou-oty/seo-audit)
 A local Windows desktop application that crawls a website and audits its technical SEO. Everything runs on the user's PC, with no cloud service.
 
 - Crawler with sitemap discovery and an HTTP/HTML parsing pipeline
-- **45 audit rules**: indexability, content, images, links, security, social tags
-- Exports to CSV, XLSX and JSON, plus client and developer **PDF reports**
+- **71 audit rules** in 10 groups: indexability, content, images, links, HTTP, security, social tags, structured data, international, CMS and e-commerce
+- Exports to CSV, TSV, XLSX, JSON and HTML, plus client and developer **PDF reports**
 - Tested with a pytest suite across crawler, storage, rules and reports
 
 **Built with:** Python · TypeScript · React · Tauri · SQLite<br>
-**Status:** 🔵 In development (v0.1.0) · source private
+**Status:** 🔵 In development (v0.1.0) · [source on GitHub](https://github.com/tamejjou-oty/seo-audit)
 
 </td>
 <td width="50%" valign="top">
@@ -57,7 +57,7 @@ A Windows app that turns long videos, ideas and voice recordings into captioned 
 <tr>
 <td width="50%" valign="top">
 
-### PixelTech Scanner
+### [PixelTech Scanner](https://github.com/tamejjou-oty/PixelTechScanner)
 <img src="assets/pixeltech-scanner.jpg" alt="PixelTech Scanner dashboard" width="100%">
 
 A Windows desktop app that manages supplier product imports and keeps prices and stock up to date for the Pixatech WooCommerce store.
@@ -69,12 +69,12 @@ A Windows desktop app that manages supplier product imports and keeps prices and
 - 10 workspaces: dashboard, import, update, tracked products, pricing, review queue, reports, suppliers, notifications, settings
 
 **Built with:** Python · PySide6 · SQLite · Playwright<br>
-**Status:** 🟢 In daily use (v2.0) for the Pixatech store · source private
+**Status:** 🟢 In daily use (v2.0) for the Pixatech store · [source on GitHub](https://github.com/tamejjou-oty/PixelTechScanner)
 
 </td>
 <td width="50%" valign="top">
 
-### Automated XLSX Script
+### [Automated XLSX Script](https://github.com/tamejjou-oty/automated-xlsx-script)
 A Node.js script that compares products, prices and stock between two online stores and produces an Excel report.
 
 - Scrapes both stores category by category (static and JavaScript-rendered pages)
@@ -82,7 +82,7 @@ A Node.js script that compares products, prices and stock between two online sto
 - Builds a formatted workbook: one sheet per category plus a summary sheet
 
 **Built with:** JavaScript · Node.js · Puppeteer · Cheerio · ExcelJS<br>
-**Status:** 🟢 Working script · source private
+**Status:** 🟢 Working script · [source on GitHub](https://github.com/tamejjou-oty/automated-xlsx-script)
 
 </td>
 </tr>
