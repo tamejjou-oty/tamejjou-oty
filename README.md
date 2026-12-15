@@ -100,6 +100,9 @@ A Node.js script that compares products, prices and stock between two online sto
 
 ## Website portfolio
 
+<a href="https://pixatech.ma/"><img src="assets/pixatech.jpg" alt="Pixatech online store" width="100%"></a>
+<b>Pixatech</b> — online store for gaming and electronics in Morocco · WordPress, WooCommerce, Elementor · 505 products in 35 categories
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -118,7 +121,7 @@ A Node.js script that compares products, prices and stock between two online sto
 | **[Private Chef Marrakech](https://www.privatechef-marrakech.com/)** | Website for a private chef offering dining experiences in villas and riads in Marrakech. English, French and Spanish. | HTML · CSS · JavaScript | 🟢 Live |
 | **[AI Clip Studio](https://ai-clip-studio.pixatech.ma/)** | Sales and download site for my Windows app, in English and Arabic, with PayPal checkout and an owner dashboard. | Laravel (PHP) · HTML · CSS · JavaScript | 🟢 Live |
 | **[Amal's Glam Nails](https://knightly-seashell-ant-44.hostingersite.com/)** | Nail salon website with services, gallery and online booking, in French, Arabic and English. | HTML · CSS · JavaScript | 🟡 Design ready, waiting for its domain |
-| **[Pixatech](https://pixatech.ma/)** | Moroccan online store for video games, consoles, accessories and gift cards. | WordPress · WooCommerce · Elementor | ⚪ Closed for now |
+| **[Pixatech](https://pixatech.ma/)** | Moroccan online store for consoles, laptops, PC components, smartphones and accessories, with delivery across Morocco. Its catalogue is kept in sync by PixelTech Scanner. | WordPress · WooCommerce · Elementor | 🟢 Live |
 | **Marrakech Desert Spirit** | Tourism website for desert experiences around Marrakech. | — | ⚪ Temporarily unavailable |
 
 <br>
