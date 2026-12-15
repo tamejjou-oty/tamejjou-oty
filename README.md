@@ -58,15 +58,18 @@ A Windows app that turns long videos, ideas and voice recordings into captioned 
 <td width="50%" valign="top">
 
 ### PixelTech Scanner
+<img src="assets/pixeltech-scanner.jpg" alt="PixelTech Scanner dashboard" width="100%">
+
 A Windows desktop app that manages supplier product imports and keeps prices and stock up to date for the Pixatech WooCommerce store.
 
 - Scans supplier catalogues and categories
 - Detects duplicates by URL, SKU, reference and title
 - Category-based pricing rules (fixed or percentage margin)
 - Creates and updates products through the WooCommerce REST API, only after approval
+- 10 workspaces: dashboard, import, update, tracked products, pricing, review queue, reports, suppliers, notifications, settings
 
 **Built with:** Python · PySide6 · SQLite · Playwright<br>
-**Status:** 🔵 Working baseline, UI redesign in progress · source private
+**Status:** 🟢 In daily use (v2.0) for the Pixatech store · source private
 
 </td>
 <td width="50%" valign="top">
@@ -97,12 +100,25 @@ A Node.js script that compares products, prices and stock between two online sto
 
 ## Website portfolio
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ai-clip-studio.pixatech.ma/"><img src="assets/ai-clip-studio.jpg" alt="AI Clip Studio website" width="100%"></a>
+<b>AI Clip Studio</b> — product website · Laravel
+</td>
+<td width="50%" valign="top">
+<a href="https://knightly-seashell-ant-44.hostingersite.com/"><img src="assets/nails.jpg" alt="Amal's Glam Nails website" width="100%"></a>
+<b>Amal's Glam Nails</b> — salon website · HTML, CSS, JavaScript
+</td>
+</tr>
+</table>
+
 | Website | What it is | Built with | Status |
 |---|---|---|---|
 | **[Private Chef Marrakech](https://www.privatechef-marrakech.com/)** | Website for a private chef offering dining experiences in villas and riads in Marrakech. English, French and Spanish. | HTML · CSS · JavaScript | 🟢 Live |
 | **[AI Clip Studio](https://ai-clip-studio.pixatech.ma/)** | Sales and download site for my Windows app, in English and Arabic, with PayPal checkout and an owner dashboard. | Laravel (PHP) · HTML · CSS · JavaScript | 🟢 Live |
-| **[Amal's Glam Nails](https://knightly-seashell-ant-44.hostingersite.com/)** | Nail salon website with services, gallery and online booking, in French, Arabic and English. | HTML · CSS · JavaScript | 🟡 Preview address |
-| **[Pixatech](https://pixatech.ma/)** | Moroccan online store for video games, consoles, accessories and gift cards. | WordPress · WooCommerce · Elementor | 🟡 Coming soon |
+| **[Amal's Glam Nails](https://knightly-seashell-ant-44.hostingersite.com/)** | Nail salon website with services, gallery and online booking, in French, Arabic and English. | HTML · CSS · JavaScript | 🟡 Design ready, waiting for its domain |
+| **[Pixatech](https://pixatech.ma/)** | Moroccan online store for video games, consoles, accessories and gift cards. | WordPress · WooCommerce · Elementor | ⚪ Closed for now |
 | **Marrakech Desert Spirit** | Tourism website for desert experiences around Marrakech. | — | ⚪ Temporarily unavailable |
 
 <br>
@@ -150,8 +166,7 @@ Most of my code lives in private repositories, which public statistics cards don
 
 - **AI Clip Studio** — new versions and updates for customers
 - **SEO Top Audit** — finishing the desktop app toward a first release
-- **PixelTech Scanner** — redesigning the interface
-- **Pixatech** — preparing the online store for launch
+- **PixelTech Scanner** — keeping the Pixatech catalogue in sync with suppliers
 
 ## Contact
 
@@ -160,4 +175,4 @@ Most of my code lives in private repositories, which public statistics cards don
   <a href="https://github.com/tamejjou-oty">GitHub — tamejjou-oty</a>
 </p>
 
-<sub>🟢 live / working · 🔵 in development · 🟡 not public yet · ⚪ unavailable · 🟤 archived</sub>
+<sub>🟢 live / working · 🔵 in development · 🟡 waiting to go live · ⚪ unavailable · 🟤 archived</sub>
