@@ -1,41 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-  <title id="t">Othmane Tamejjou</title>
-  <desc id="d">Software engineering student building of desktop tools for SEO, e-commerce and automation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Othmane Tamejjou — Software Engineering Student &amp; Developer</title>
+  <desc id="desc">Software engineering student in Morocco building desktop applications, SEO tools, e-commerce automation, and business websites.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070d1f"/>
-      <stop offset="0.6" stop-color="#0b1633"/>
-      <stop offset="1" stop-color="#0f2350"/>
+      <stop offset="0" stop-color="#050B1A"/>
+      <stop offset="0.55" stop-color="#0B1633"/>
+      <stop offset="1" stop-color="#102552"/>
     </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3b82f6"/>
-      <stop offset="1" stop-color="#22d3ee"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
-      <stop offset="0" stop-color="#2563eb" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    <radialGradient id="glowA" cx="0.88" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#1e3a8a" stroke-opacity="0.25" stroke-width="1"/>
+    <radialGradient id="glowB" cx="0.12" cy="0.95" r="0.45">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1E3A8A" stroke-opacity="0.22" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
-  <g font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
-    <text x="64" y="118" fill="#f8fafc" font-size="52" font-weight="700" letter-spacing="0.5">Othmane Tamejjou</text>
-    <rect x="66" y="140" width="96" height="4" rx="2" fill="url(#line)"/>
-    <text x="64" y="190" fill="#93c5fd" font-size="24" font-weight="500">Software Engineering Student · Websites · Desktop Tools</text>
-    <text x="64" y="232" fill="#94a3b8" font-size="18">Websites, SEO software and automation for real businesses in Marrakech, Morocco</text>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowA)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowB)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#1E3A8A" stroke-opacity="0.65"/>
+
+  <g font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="64" y="64" fill="#60A5FA" font-size="13" font-weight="600" letter-spacing="2.2">MARRAKECH, MOROCCO  ·  GITHUB.COM/TAMEJJOU-OTY</text>
+    <text x="64" y="122" fill="#F8FAFC" font-size="50" font-weight="700" letter-spacing="0.2">Othmane Tamejjou</text>
+    <rect x="64" y="142" width="110" height="4" rx="2" fill="url(#accent)"/>
+    <text x="64" y="186" fill="#93C5FD" font-size="22" font-weight="600">Software Engineering Student  ·  Desktop Tools &amp; Web Developer</text>
+    <text x="64" y="218" fill="#CBD5E1" font-size="16">Building local-first Windows apps, SEO &amp; automation tools, and business websites.</text>
+
+    <!-- Focus pills -->
+    <g font-size="13" font-weight="600" fill="#E2E8F0">
+      <rect x="64" y="246" width="118" height="32" rx="16" fill="#0F2350" stroke="#3B82F6" stroke-opacity="0.6"/>
+      <text x="123" y="267" text-anchor="middle">Tauri v2 · Rust</text>
+
+      <rect x="194" y="246" width="150" height="32" rx="16" fill="#0F2350" stroke="#3B82F6" stroke-opacity="0.6"/>
+      <text x="269" y="267" text-anchor="middle">Python · Automation</text>
+
+      <rect x="356" y="246" width="142" height="32" rx="16" fill="#0F2350" stroke="#3B82F6" stroke-opacity="0.6"/>
+      <text x="427" y="267" text-anchor="middle">React · TypeScript</text>
+
+      <rect x="510" y="246" width="160" height="32" rx="16" fill="#0F2350" stroke="#22D3EE" stroke-opacity="0.5"/>
+      <text x="590" y="267" text-anchor="middle">Web &amp; E-Commerce</text>
+    </g>
   </g>
-  <g transform="translate(930 78)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="0" y="0" width="200" height="140" rx="12" stroke="#3b82f6" stroke-opacity="0.7" stroke-width="2" fill="#0b1633" fill-opacity="0.6"/>
-    <path d="M0 30H200" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="2"/>
-    <circle cx="18" cy="15" r="4" fill="#3b82f6" stroke="none"/>
-    <circle cx="34" cy="15" r="4" fill="#60a5fa" stroke="none" fill-opacity="0.7"/>
-    <circle cx="50" cy="15" r="4" fill="#93c5fd" stroke="none" fill-opacity="0.5"/>
-    <path d="M28 62l-14 16 14 16" stroke="#22d3ee" stroke-width="4"/>
-    <path d="M172 62l14 16-14 16" stroke="#22d3ee" stroke-width="4"/>
-    <path d="M60 70H140M60 88H124M60 106H112" stroke="#93c5fd" stroke-opacity="0.8" stroke-width="5"/>
+
+  <!-- Minimal code window illustration -->
+  <g transform="translate(888 70)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="248" height="180" rx="12" fill="#081229" fill-opacity="0.88" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M0 34H248" stroke="#1E3A8A" stroke-width="1.5"/>
+    <circle cx="20" cy="17" r="4.5" fill="#3B82F6"/>
+    <circle cx="36" cy="17" r="4.5" fill="#60A5FA" fill-opacity="0.75"/>
+    <circle cx="52" cy="17" r="4.5" fill="#22D3EE" fill-opacity="0.6"/>
+    <text x="72" y="21" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">portfolio.config</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">
+      <text x="20" y="62" fill="#60A5FA">const</text>
+      <text x="64" y="62" fill="#E2E8F0">focus = [</text>
+      <text x="34" y="86" fill="#22D3EE">"desktop-apps",</text>
+      <text x="34" y="108" fill="#22D3EE">"seo-tooling",</text>
+      <text x="34" y="130" fill="#22D3EE">"automation",</text>
+      <text x="34" y="152" fill="#22D3EE">"websites"</text>
+      <text x="20" y="170" fill="#E2E8F0">];</text>
+    </g>
   </g>
 </svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="200" viewBox="0 0 520 200" role="img" aria-labelledby="t d">
+  <title id="t">GitHub Public Snapshot — tamejjou-oty</title>
+  <desc id="d">Verified public GitHub metrics as of December 28, 2026: 6 public repositories, 7 total stars, 2 published releases, and 4 followers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071026"/>
+      <stop offset="1" stop-color="#0B1633"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="520" height="200" rx="12" fill="url(#bg)" stroke="#1E3A8A" stroke-opacity="0.7"/>
+  <rect x="0" y="0" width="520" height="4" rx="2" fill="url(#bar)"/>
+
+  <g font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="24" y="34" fill="#93C5FD" font-size="15" font-weight="700">GitHub Public Snapshot</text>
+    <text x="496" y="34" text-anchor="end" fill="#94A3B8" font-size="11">Updated 2026-12-28</text>
+
+    <!-- Stat boxes -->
+    <g transform="translate(24 52)">
+      <rect width="110" height="72" rx="8" fill="#0F1F44" stroke="#1E3A8A" stroke-opacity="0.6"/>
+      <text x="55" y="38" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">6</text>
+      <text x="55" y="58" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="600">Public Repos</text>
+    </g>
+
+    <g transform="translate(144 52)">
+      <rect width="110" height="72" rx="8" fill="#0F1F44" stroke="#1E3A8A" stroke-opacity="0.6"/>
+      <text x="55" y="38" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">7</text>
+      <text x="55" y="58" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="600">Total Stars</text>
+    </g>
+
+    <g transform="translate(264 52)">
+      <rect width="110" height="72" rx="8" fill="#0F1F44" stroke="#1E3A8A" stroke-opacity="0.6"/>
+      <text x="55" y="38" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">2</text>
+      <text x="55" y="58" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="600">Releases</text>
+    </g>
+
+    <g transform="translate(384 52)">
+      <rect width="112" height="72" rx="8" fill="#0F1F44" stroke="#1E3A8A" stroke-opacity="0.6"/>
+      <text x="56" y="38" text-anchor="middle" fill="#F8FAFC" font-size="26" font-weight="700">4</text>
+      <text x="56" y="58" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="600">Followers</text>
+    </g>
+
+    <text x="24" y="156" fill="#CBD5E1" font-size="12">Languages in public repos: Python · TypeScript · Rust · JavaScript · C</text>
+    <text x="24" y="177" fill="#64748B" font-size="11">Snapshot from GitHub REST API (tamejjou-oty). Values change over time.</text>
+  </g>
+</svg>
